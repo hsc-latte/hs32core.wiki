@@ -23,9 +23,14 @@ From FPGA-ASIC. notes:
     * Post-implementation provides simulation model on the timing characteristics of what is going on inside the FPGA - this way somewhat realistic timing characteristics can be observed. This will vary significantly based on the target device and tooling used to generate these models - can setup scenarios for "worst-case". Currently unsure how models work for results of OpenLANE, etc..
   * Pipeline to get the best timing - everything is a game of "red-light; green-light". This is typical in FPGA designs as registers are "free" (typically follow the output directly of a mux'd lookup table).
 * Use current PDK process - no internal clocking - just rely on external clock
+
+
+## Points to consider
+* Voltage shock protection on pins
+* Packaging and wire bonding planning
+* design rule checking and verification at every step of the process... to ensure the final mask is free of bugs.
 * Mixing clock domains - can be tricky based on metastability, timing comes into play heavily here - come up with multi-register hand-shake, synchronizer, FIFO, etc.. design
-
-
+  - do we need to do something special on input pins here?
 
 
 
