@@ -26,6 +26,7 @@ From FPGA-ASIC. notes:
 
 
 ## Points to consider
+* Power On Reset - how do we get the processor to boot up into a known state for some registers (like at least the program counter)?
 * Voltage shock protection on pins
 * Packaging and wire bonding planning
 * design rule checking and verification at every step of the process... to ensure the final mask is free of bugs.
