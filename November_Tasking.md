@@ -32,6 +32,7 @@ From FPGA-ASIC. notes:
 * design rule checking and verification at every step of the process... to ensure the final mask is free of bugs.
 * Mixing clock domains - can be tricky based on metastability, timing comes into play heavily here - come up with multi-register hand-shake, synchronizer, FIFO, etc.. design
   - do we need to do something special on input pins here?
+* Figure out how much current we can safely source/sink on output pins
 
 
 
