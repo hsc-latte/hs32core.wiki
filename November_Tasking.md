@@ -26,6 +26,7 @@ From FPGA-ASIC. notes:
 
 
 ## Points to consider
+* Tri-State inputs? How do we make an pin that is either input, output, etc and switch in software
 * Power On Reset - how do we get the processor to boot up into a known state for some registers (like at least the program counter)?
 * Voltage shock protection on pins
 * Packaging and wire bonding planning
